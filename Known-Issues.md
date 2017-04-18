@@ -1,2 +1,0 @@
-There is a known issue with installations from the Visual Studio Marketplace. If you have VS 2017 and an older VS version installed you might be unable to install the extension.
-See [issue #1](../../issues/1) for the solution.
